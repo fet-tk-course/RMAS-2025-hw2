@@ -28,8 +28,8 @@ Zadaća je podijeljena u tri verzije različite težine, pri čemu student bira 
 | Verzija | Tema | Cilj | Težina |
 |--------|------|-------|--------|
 | A | Mood Selector / Odabir raspoloženja | Osnovni UI + klikovi + state | ⭐⭐☆☆☆ |
-| B | Mini Quiz App | UI + state + liste + logika napredovanja | ⭐⭐⭐⭐☆ |
-| C | Reaction Tap Game / Mini igra | State machine + tajmer + slike + logika igre | ⭐⭐⭐⭐⭐ |
+| B | Mini Kviz | UI + state + liste + logika napredovanja | ⭐⭐⭐⭐☆ |
+| C | Mini Igra / Mini igra | State + slike + logika igre | ⭐⭐⭐⭐⭐ |
 
 Detaljan opis svake verzije dostupan je u dokumentima:
 
